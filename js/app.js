@@ -25,7 +25,10 @@ const App = {
       return;
     }
 
-    const serviceLabel = serviceType === '平日' ? '平日ダイヤ' : '土日祝ダイヤ';
+    const special = GTFS.getSpecialService(serviceType);
+    const serviceLabel = special
+      ? (special.label || `${serviceType}ダイヤ`)
+      : (serviceType === '平日' ? '平日ダイヤ' : '土日祝ダイヤ');
     document.getElementById('service-type').textContent = `種別: ${serviceLabel}`;
 
     const tripsByDir = GTFS.getTripsByDirection(today);

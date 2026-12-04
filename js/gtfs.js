@@ -35,6 +35,12 @@ const GTFS = {
       return '運休';
     }
 
+    // 特別ダイヤ（正月ダイヤなど）。calendar.json の special_services に
+    // 名前と走る便（trip_id）が書いてあるときだけ使う
+    if (exc && exc['特別ダイヤ'] && this.getSpecialService(exc['特別ダイヤ'])) {
+      return exc['特別ダイヤ'];
+    }
+
     // 例外日チェック（祝日など）
     if (exc) {
       if (exc['土日祝'] === 'add') return '土日祝';
@@ -53,7 +59,19 @@ const GTFS = {
   getTripsForDate(date) {
     const serviceType = this.getServiceType(date);
     if (serviceType === '運休') return [];
+    // 特別ダイヤは、書いてある便だけを出す（例: 正月ダイヤ＝土日祝ダイヤのうち6便）
+    const special = this.getSpecialService(serviceType);
+    if (special) {
+      return this.trips.filter(t => special.trip_ids.includes(t.trip_id));
+    }
     return this.trips.filter(t => t.service_id === serviceType);
+  },
+
+  // 特別ダイヤの定義（無ければ null）
+  getSpecialService(name) {
+    const defs = this.calendar && this.calendar.special_services;
+    const def = defs ? defs[name] : null;
+    return (def && Array.isArray(def.trip_ids) && def.trip_ids.length > 0) ? def : null;
   },
 
   // 方面別にグループ化
