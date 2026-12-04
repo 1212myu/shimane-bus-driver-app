@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shimane-bus-v22';
+const CACHE_NAME = 'shimane-bus-v23';
 const ASSETS = [
   './',
   './index.html',

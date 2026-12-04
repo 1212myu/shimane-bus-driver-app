@@ -8,6 +8,10 @@ const Matching = {
 
   startDetected: false,
 
+  // 次のバス停に「いちばん近づいたときの距離」。次のバス停が変わるたびに取り直す。
+  // 飛ばし補正（スキップ補正）を、次のバス停から離れ始めたときだけに限るために使う。
+  nextMinDist: Infinity,
+
   reset(trip) {
     this.currentTrip = trip;
     this.passedStopIndex = -1;
@@ -15,6 +19,7 @@ const Matching = {
     this.prevLat = null;
     this.prevLon = null;
     this.startDetected = false;
+    this.nextMinDist = Infinity;
   },
 
   // 途中始動対応: 初回GPS取得時に最寄りのバス停を検出し、
@@ -105,14 +110,29 @@ const Matching = {
 
     const distance = this.haversine(lat, lon, stopData.lat, stopData.lon);
 
+    // 次のバス停にいちばん近づいた距離を覚えておく
+    if (distance < this.nextMinDist) this.nextMinDist = distance;
+
     // B) スキップ補正は次の2停までに限定
     const skipLimit = Math.min(nextIdx + 3, stops.length);
     for (let i = nextIdx + 1; i < skipLimit; i++) {
       const futureStop = GTFS.getStop(stops[i].stop_id);
       if (!futureStop) continue;
       const futureDist = this.haversine(lat, lon, futureStop.lat, futureStop.lon);
+      // E) 次のバス停にまだ向かっている間は、先のバス停で飛ばさない。
+      //    行って戻る道（例: マリンゲート前 → 北垣の交差点 → 垣の内 → 北垣）では、
+      //    行きに「先のバス停」（北垣）のすぐ横を通る。ここで飛ばすと、
+      //    まだ行っていない垣の内が通過済みになってしまう。
+      //    次のバス停からはっきり離れた（いちばん近づいた距離より 150m 以上遠くなった）
+      //    ときだけ、「通り過ぎたのに拾えなかった」とみなして飛ばす。
+      //    150m は GPS のぶれ（精度100mまで使う）で誤って飛ばさないための幅。
+      //    バス停どうしが近いところは、その間隔の半分にする。
+      const gap = this.haversine(stopData.lat, stopData.lon, futureStop.lat, futureStop.lon);
+      const margin = Math.min(150, gap / 2);
+      const leavingNext = distance > this.nextMinDist + margin;
       // A) 時刻ガード + C) 接近判定もスキップ補正に適用
       if (futureDist <= 100
+          && leavingNext
           && !this.isTooEarlyForStop(stops[i])
           && this.isApproaching(lat, lon, futureStop.lat, futureStop.lon)) {
         for (let j = nextIdx; j <= i; j++) {
@@ -186,6 +206,7 @@ const Matching = {
       delaySec: diff
     });
     this.passedStopIndex = idx;
+    this.nextMinDist = Infinity; // 次のバス停が変わったので取り直す
   },
 
   getState(lat, lon) {
