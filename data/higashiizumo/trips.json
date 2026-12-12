@@ -1,0 +1,2744 @@
+[
+  {
+    "trip_id": "hi_adakae_0840",
+    "service_id": "平日",
+    "route": "出雲郷線",
+    "timetable_mark": "▲",
+    "direction": "出雲郷線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "08:40",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "08:40",
+        "departure": "08:40",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "08:41",
+        "departure": "08:41",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "08:42",
+        "departure": "08:42",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "08:45",
+        "departure": "08:45",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "08:47",
+        "departure": "08:47",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_106_01",
+        "name": "大木",
+        "arrival": "08:49",
+        "departure": "08:49",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_107_01",
+        "name": "町東",
+        "arrival": "08:50",
+        "departure": "08:50",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_108_01",
+        "name": "町西",
+        "arrival": "08:51",
+        "departure": "08:51",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_109_01",
+        "name": "竹矢",
+        "arrival": "08:56",
+        "departure": "08:56",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_110_01",
+        "name": "竹の花",
+        "arrival": "09:00",
+        "departure": "09:00",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_111_01",
+        "name": "前出雲郷公民館前",
+        "arrival": "09:01",
+        "departure": "09:01",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_112_01",
+        "name": "今宮",
+        "arrival": "09:04",
+        "departure": "09:04",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_113_01",
+        "name": "春日",
+        "arrival": "09:05",
+        "departure": "09:05",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_114_01",
+        "name": "春日台",
+        "arrival": "09:07",
+        "departure": "09:07",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_115_01",
+        "name": "九反田",
+        "arrival": "09:10",
+        "departure": "09:10",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_116_01",
+        "name": "内馬集会所",
+        "arrival": "09:11",
+        "departure": "09:11",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_117_01",
+        "name": "須田",
+        "arrival": "09:14",
+        "departure": "09:14",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_130_01",
+        "name": "須田集会所",
+        "arrival": "09:16",
+        "departure": "09:16",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_131_01",
+        "name": "上新上",
+        "arrival": "09:18",
+        "departure": "09:18",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "09:23",
+        "departure": "09:23",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "09:24",
+        "departure": "09:24",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "09:26",
+        "departure": "09:26",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "09:28",
+        "departure": "09:28",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "09:29",
+        "departure": "09:29",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "09:30",
+        "departure": "09:30",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "09:33",
+        "departure": "09:33",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "09:35",
+        "departure": "09:35",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "09:37",
+        "departure": "09:37",
+        "sequence": 28
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "09:38",
+        "departure": "09:38",
+        "sequence": 29
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "09:39",
+        "departure": "09:39",
+        "sequence": 30
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_adakae_0955",
+    "service_id": "平日",
+    "route": "出雲郷線",
+    "timetable_mark": "▲",
+    "direction": "出雲郷線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "09:55",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "09:55",
+        "departure": "09:55",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "09:56",
+        "departure": "09:56",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "09:57",
+        "departure": "09:57",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "10:00",
+        "departure": "10:00",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "10:02",
+        "departure": "10:02",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_106_01",
+        "name": "大木",
+        "arrival": "10:04",
+        "departure": "10:04",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_107_01",
+        "name": "町東",
+        "arrival": "10:05",
+        "departure": "10:05",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_108_01",
+        "name": "町西",
+        "arrival": "10:06",
+        "departure": "10:06",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_109_01",
+        "name": "竹矢",
+        "arrival": "10:11",
+        "departure": "10:11",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_110_01",
+        "name": "竹の花",
+        "arrival": "10:15",
+        "departure": "10:15",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_111_01",
+        "name": "前出雲郷公民館前",
+        "arrival": "10:16",
+        "departure": "10:16",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_112_01",
+        "name": "今宮",
+        "arrival": "10:19",
+        "departure": "10:19",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_113_01",
+        "name": "春日",
+        "arrival": "10:20",
+        "departure": "10:20",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_114_01",
+        "name": "春日台",
+        "arrival": "10:22",
+        "departure": "10:22",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_115_01",
+        "name": "九反田",
+        "arrival": "10:25",
+        "departure": "10:25",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_116_01",
+        "name": "内馬集会所",
+        "arrival": "10:26",
+        "departure": "10:26",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_117_01",
+        "name": "須田",
+        "arrival": "10:29",
+        "departure": "10:29",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_130_01",
+        "name": "須田集会所",
+        "arrival": "10:31",
+        "departure": "10:31",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_131_01",
+        "name": "上新上",
+        "arrival": "10:33",
+        "departure": "10:33",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "10:38",
+        "departure": "10:38",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "10:39",
+        "departure": "10:39",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "10:41",
+        "departure": "10:41",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "10:43",
+        "departure": "10:43",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "10:44",
+        "departure": "10:44",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "10:45",
+        "departure": "10:45",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "10:48",
+        "departure": "10:48",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "10:50",
+        "departure": "10:50",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "10:52",
+        "departure": "10:52",
+        "sequence": 28
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "10:53",
+        "departure": "10:53",
+        "sequence": 29
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "10:54",
+        "departure": "10:54",
+        "sequence": 30
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_adakae_1220",
+    "service_id": "平日",
+    "route": "出雲郷線",
+    "timetable_mark": "▲",
+    "direction": "出雲郷線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "12:20",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "12:20",
+        "departure": "12:20",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "12:21",
+        "departure": "12:21",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "12:22",
+        "departure": "12:22",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "12:25",
+        "departure": "12:25",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "12:27",
+        "departure": "12:27",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_106_01",
+        "name": "大木",
+        "arrival": "12:29",
+        "departure": "12:29",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_107_01",
+        "name": "町東",
+        "arrival": "12:30",
+        "departure": "12:30",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_108_01",
+        "name": "町西",
+        "arrival": "12:31",
+        "departure": "12:31",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_109_01",
+        "name": "竹矢",
+        "arrival": "12:36",
+        "departure": "12:36",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_110_01",
+        "name": "竹の花",
+        "arrival": "12:40",
+        "departure": "12:40",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_111_01",
+        "name": "前出雲郷公民館前",
+        "arrival": "12:41",
+        "departure": "12:41",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_112_01",
+        "name": "今宮",
+        "arrival": "12:44",
+        "departure": "12:44",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_113_01",
+        "name": "春日",
+        "arrival": "12:45",
+        "departure": "12:45",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_114_01",
+        "name": "春日台",
+        "arrival": "12:47",
+        "departure": "12:47",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_115_01",
+        "name": "九反田",
+        "arrival": "12:50",
+        "departure": "12:50",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_116_01",
+        "name": "内馬集会所",
+        "arrival": "12:51",
+        "departure": "12:51",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_117_01",
+        "name": "須田",
+        "arrival": "12:54",
+        "departure": "12:54",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_130_01",
+        "name": "須田集会所",
+        "arrival": "12:56",
+        "departure": "12:56",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_131_01",
+        "name": "上新上",
+        "arrival": "12:58",
+        "departure": "12:58",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "13:03",
+        "departure": "13:03",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "13:04",
+        "departure": "13:04",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "13:06",
+        "departure": "13:06",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "13:08",
+        "departure": "13:08",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "13:09",
+        "departure": "13:09",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "13:10",
+        "departure": "13:10",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "13:13",
+        "departure": "13:13",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "13:15",
+        "departure": "13:15",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "13:17",
+        "departure": "13:17",
+        "sequence": 28
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "13:18",
+        "departure": "13:18",
+        "sequence": 29
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "13:19",
+        "departure": "13:19",
+        "sequence": 30
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_adakae_1420",
+    "service_id": "平日",
+    "route": "出雲郷線",
+    "timetable_mark": "▲",
+    "direction": "出雲郷線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "14:20",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "14:20",
+        "departure": "14:20",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "14:21",
+        "departure": "14:21",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "14:22",
+        "departure": "14:22",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "14:25",
+        "departure": "14:25",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "14:27",
+        "departure": "14:27",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_106_01",
+        "name": "大木",
+        "arrival": "14:29",
+        "departure": "14:29",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_107_01",
+        "name": "町東",
+        "arrival": "14:30",
+        "departure": "14:30",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_108_01",
+        "name": "町西",
+        "arrival": "14:31",
+        "departure": "14:31",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_109_01",
+        "name": "竹矢",
+        "arrival": "14:36",
+        "departure": "14:36",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_110_01",
+        "name": "竹の花",
+        "arrival": "14:40",
+        "departure": "14:40",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_111_01",
+        "name": "前出雲郷公民館前",
+        "arrival": "14:41",
+        "departure": "14:41",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_112_01",
+        "name": "今宮",
+        "arrival": "14:44",
+        "departure": "14:44",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_113_01",
+        "name": "春日",
+        "arrival": "14:45",
+        "departure": "14:45",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_114_01",
+        "name": "春日台",
+        "arrival": "14:47",
+        "departure": "14:47",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_115_01",
+        "name": "九反田",
+        "arrival": "14:50",
+        "departure": "14:50",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_116_01",
+        "name": "内馬集会所",
+        "arrival": "14:51",
+        "departure": "14:51",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_117_01",
+        "name": "須田",
+        "arrival": "14:54",
+        "departure": "14:54",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_130_01",
+        "name": "須田集会所",
+        "arrival": "14:56",
+        "departure": "14:56",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_131_01",
+        "name": "上新上",
+        "arrival": "14:58",
+        "departure": "14:58",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "15:03",
+        "departure": "15:03",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "15:04",
+        "departure": "15:04",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "15:06",
+        "departure": "15:06",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "15:08",
+        "departure": "15:08",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "15:09",
+        "departure": "15:09",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "15:10",
+        "departure": "15:10",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "15:13",
+        "departure": "15:13",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "15:15",
+        "departure": "15:15",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "15:17",
+        "departure": "15:17",
+        "sequence": 28
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "15:18",
+        "departure": "15:18",
+        "sequence": 29
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "15:19",
+        "departure": "15:19",
+        "sequence": 30
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_adakae_1642",
+    "service_id": "平日",
+    "route": "出雲郷線",
+    "timetable_mark": "▲",
+    "direction": "出雲郷線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "16:42",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "16:42",
+        "departure": "16:42",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "16:43",
+        "departure": "16:43",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "16:44",
+        "departure": "16:44",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "16:47",
+        "departure": "16:47",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "16:49",
+        "departure": "16:49",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_106_01",
+        "name": "大木",
+        "arrival": "16:51",
+        "departure": "16:51",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_107_01",
+        "name": "町東",
+        "arrival": "16:52",
+        "departure": "16:52",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_108_01",
+        "name": "町西",
+        "arrival": "16:53",
+        "departure": "16:53",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_109_01",
+        "name": "竹矢",
+        "arrival": "16:58",
+        "departure": "16:58",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_110_01",
+        "name": "竹の花",
+        "arrival": "17:02",
+        "departure": "17:02",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_111_01",
+        "name": "前出雲郷公民館前",
+        "arrival": "17:03",
+        "departure": "17:03",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_112_01",
+        "name": "今宮",
+        "arrival": "17:06",
+        "departure": "17:06",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_113_01",
+        "name": "春日",
+        "arrival": "17:07",
+        "departure": "17:07",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_114_01",
+        "name": "春日台",
+        "arrival": "17:09",
+        "departure": "17:09",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_115_01",
+        "name": "九反田",
+        "arrival": "17:12",
+        "departure": "17:12",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_116_01",
+        "name": "内馬集会所",
+        "arrival": "17:13",
+        "departure": "17:13",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_117_01",
+        "name": "須田",
+        "arrival": "17:16",
+        "departure": "17:16",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_130_01",
+        "name": "須田集会所",
+        "arrival": "17:18",
+        "departure": "17:18",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_131_01",
+        "name": "上新上",
+        "arrival": "17:20",
+        "departure": "17:20",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "17:25",
+        "departure": "17:25",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "17:26",
+        "departure": "17:26",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "17:28",
+        "departure": "17:28",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "17:30",
+        "departure": "17:30",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "17:31",
+        "departure": "17:31",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "17:32",
+        "departure": "17:32",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "17:35",
+        "departure": "17:35",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "17:37",
+        "departure": "17:37",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "17:39",
+        "departure": "17:39",
+        "sequence": 28
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "17:40",
+        "departure": "17:40",
+        "sequence": 29
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "17:41",
+        "departure": "17:41",
+        "sequence": 30
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_kamiito_0746",
+    "service_id": "平日",
+    "route": "上意東線",
+    "timetable_mark": "▲",
+    "direction": "上意東線",
+    "headsign": "揖屋駅",
+    "first_stop": "本谷奥組",
+    "first_time": "07:46",
+    "stop_times": [
+      {
+        "stop_id": "hi_145_01",
+        "name": "本谷奥組",
+        "arrival": "07:46",
+        "departure": "07:46",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_144_01",
+        "name": "乗光寺前",
+        "arrival": "07:48",
+        "departure": "07:48",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_143_01",
+        "name": "上意東研修センター",
+        "arrival": "07:52",
+        "departure": "07:52",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_142_01",
+        "name": "畑集会所",
+        "arrival": "07:54",
+        "departure": "07:54",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_141_01",
+        "name": "高庭公会堂",
+        "arrival": "07:57",
+        "departure": "07:57",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_140_01",
+        "name": "高庭",
+        "arrival": "07:58",
+        "departure": "07:58",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_139_01",
+        "name": "中央公園前",
+        "arrival": "07:59",
+        "departure": "07:59",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_138_01",
+        "name": "附谷中",
+        "arrival": "08:00",
+        "departure": "08:00",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_137_01",
+        "name": "附谷下",
+        "arrival": "08:01",
+        "departure": "08:01",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_136_01",
+        "name": "揖屋小学校前",
+        "arrival": "08:02",
+        "departure": "08:02",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "08:03",
+        "departure": "08:03",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "08:05",
+        "departure": "08:05",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "08:07",
+        "departure": "08:07",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "08:09",
+        "departure": "08:09",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "08:10",
+        "departure": "08:10",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "08:11",
+        "departure": "08:11",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "08:14",
+        "departure": "08:14",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "08:16",
+        "departure": "08:16",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "08:18",
+        "departure": "08:18",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "08:19",
+        "departure": "08:19",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "08:20",
+        "departure": "08:20",
+        "sequence": 21
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_kamiito_0833",
+    "service_id": "平日",
+    "route": "上意東線",
+    "timetable_mark": "▲",
+    "direction": "上意東線",
+    "headsign": "本谷奥組",
+    "first_stop": "揖屋駅",
+    "first_time": "08:33",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "08:33",
+        "departure": "08:33",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "08:35",
+        "departure": "08:35",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "08:37",
+        "departure": "08:37",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "08:38",
+        "departure": "08:38",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_148_01",
+        "name": "五反田",
+        "arrival": "08:40",
+        "departure": "08:40",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_147_01",
+        "name": "上分",
+        "arrival": "08:42",
+        "departure": "08:42",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_141_01",
+        "name": "高庭公会堂",
+        "arrival": "08:45",
+        "departure": "08:45",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_142_01",
+        "name": "畑集会所",
+        "arrival": "08:48",
+        "departure": "08:48",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_143_01",
+        "name": "上意東研修センター",
+        "arrival": "08:52",
+        "departure": "08:52",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_144_01",
+        "name": "乗光寺前",
+        "arrival": "08:54",
+        "departure": "08:54",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_145_01",
+        "name": "本谷奥組",
+        "arrival": "08:56",
+        "departure": "08:56",
+        "sequence": 11
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_kamiito_1451",
+    "service_id": "平日",
+    "route": "上意東線",
+    "timetable_mark": "▲",
+    "direction": "上意東線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "14:51",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "14:51",
+        "departure": "14:51",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "14:52",
+        "departure": "14:52",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "14:53",
+        "departure": "14:53",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "14:56",
+        "departure": "14:56",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "14:58",
+        "departure": "14:58",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "15:00",
+        "departure": "15:00",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "15:01",
+        "departure": "15:01",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "15:03",
+        "departure": "15:03",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "15:05",
+        "departure": "15:05",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "15:07",
+        "departure": "15:07",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "15:08",
+        "departure": "15:08",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_136_01",
+        "name": "揖屋小学校前",
+        "arrival": "15:09",
+        "departure": "15:09",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_137_01",
+        "name": "附谷下",
+        "arrival": "15:10",
+        "departure": "15:10",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_138_01",
+        "name": "附谷中",
+        "arrival": "15:11",
+        "departure": "15:11",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_139_01",
+        "name": "中央公園前",
+        "arrival": "15:12",
+        "departure": "15:12",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_140_01",
+        "name": "高庭",
+        "arrival": "15:13",
+        "departure": "15:13",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_141_01",
+        "name": "高庭公会堂",
+        "arrival": "15:14",
+        "departure": "15:14",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_142_01",
+        "name": "畑集会所",
+        "arrival": "15:17",
+        "departure": "15:17",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_143_01",
+        "name": "上意東研修センター",
+        "arrival": "15:21",
+        "departure": "15:21",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_144_01",
+        "name": "乗光寺前",
+        "arrival": "15:23",
+        "departure": "15:23",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_145_01",
+        "name": "本谷奥組",
+        "arrival": "15:25",
+        "departure": "15:25",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_144_01",
+        "name": "乗光寺前",
+        "arrival": "15:27",
+        "departure": "15:27",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_143_01",
+        "name": "上意東研修センター",
+        "arrival": "15:29",
+        "departure": "15:29",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_142_01",
+        "name": "畑集会所",
+        "arrival": "15:33",
+        "departure": "15:33",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_141_01",
+        "name": "高庭公会堂",
+        "arrival": "15:36",
+        "departure": "15:36",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_147_01",
+        "name": "上分",
+        "arrival": "15:39",
+        "departure": "15:39",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_148_01",
+        "name": "五反田",
+        "arrival": "15:41",
+        "departure": "15:41",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "15:43",
+        "departure": "15:43",
+        "sequence": 28
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "15:44",
+        "departure": "15:44",
+        "sequence": 29
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "15:46",
+        "departure": "15:46",
+        "sequence": 30
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "15:48",
+        "departure": "15:48",
+        "sequence": 31
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_kamiito_1558",
+    "service_id": "平日",
+    "route": "上意東線",
+    "timetable_mark": "▲",
+    "direction": "上意東線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "15:58",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "15:58",
+        "departure": "15:58",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "16:00",
+        "departure": "16:00",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "16:02",
+        "departure": "16:02",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "16:03",
+        "departure": "16:03",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_136_01",
+        "name": "揖屋小学校前",
+        "arrival": "16:04",
+        "departure": "16:04",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_137_01",
+        "name": "附谷下",
+        "arrival": "16:05",
+        "departure": "16:05",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_138_01",
+        "name": "附谷中",
+        "arrival": "16:06",
+        "departure": "16:06",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_139_01",
+        "name": "中央公園前",
+        "arrival": "16:07",
+        "departure": "16:07",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_140_01",
+        "name": "高庭",
+        "arrival": "16:08",
+        "departure": "16:08",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_141_01",
+        "name": "高庭公会堂",
+        "arrival": "16:09",
+        "departure": "16:09",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_142_01",
+        "name": "畑集会所",
+        "arrival": "16:12",
+        "departure": "16:12",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_143_01",
+        "name": "上意東研修センター",
+        "arrival": "16:16",
+        "departure": "16:16",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_144_01",
+        "name": "乗光寺前",
+        "arrival": "16:18",
+        "departure": "16:18",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_145_01",
+        "name": "本谷奥組",
+        "arrival": "16:20",
+        "departure": "16:20",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_144_01",
+        "name": "乗光寺前",
+        "arrival": "16:22",
+        "departure": "16:22",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_143_01",
+        "name": "上意東研修センター",
+        "arrival": "16:24",
+        "departure": "16:24",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_142_01",
+        "name": "畑集会所",
+        "arrival": "16:28",
+        "departure": "16:28",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_141_01",
+        "name": "高庭公会堂",
+        "arrival": "16:31",
+        "departure": "16:31",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_147_01",
+        "name": "上分",
+        "arrival": "16:34",
+        "departure": "16:34",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_148_01",
+        "name": "五反田",
+        "arrival": "16:36",
+        "departure": "16:36",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "16:38",
+        "departure": "16:38",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "16:39",
+        "departure": "16:39",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "16:41",
+        "departure": "16:41",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "16:43",
+        "departure": "16:43",
+        "sequence": 24
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_kamiito_1730",
+    "service_id": "平日",
+    "route": "上意東線",
+    "timetable_mark": "▲",
+    "direction": "上意東線",
+    "headsign": "本谷奥組",
+    "first_stop": "揖屋駅",
+    "first_time": "17:30",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "17:30",
+        "departure": "17:30",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "17:32",
+        "departure": "17:32",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "17:34",
+        "departure": "17:34",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_134_01",
+        "name": "生協診療所前",
+        "arrival": "17:35",
+        "departure": "17:35",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_136_01",
+        "name": "揖屋小学校前",
+        "arrival": "17:36",
+        "departure": "17:36",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_137_01",
+        "name": "附谷下",
+        "arrival": "17:37",
+        "departure": "17:37",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_138_01",
+        "name": "附谷中",
+        "arrival": "17:38",
+        "departure": "17:38",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_139_01",
+        "name": "中央公園前",
+        "arrival": "17:39",
+        "departure": "17:39",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_140_01",
+        "name": "高庭",
+        "arrival": "17:40",
+        "departure": "17:40",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_141_01",
+        "name": "高庭公会堂",
+        "arrival": "17:41",
+        "departure": "17:41",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_142_01",
+        "name": "畑集会所",
+        "arrival": "17:44",
+        "departure": "17:44",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_143_01",
+        "name": "上意東研修センター",
+        "arrival": "17:48",
+        "departure": "17:48",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_144_01",
+        "name": "乗光寺前",
+        "arrival": "17:50",
+        "departure": "17:50",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_145_01",
+        "name": "本谷奥組",
+        "arrival": "17:52",
+        "departure": "17:52",
+        "sequence": 14
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_shimoito_0726",
+    "service_id": "平日",
+    "route": "下意東線",
+    "timetable_mark": "▲",
+    "direction": "下意東線",
+    "headsign": "揖屋駅",
+    "first_stop": "野呂",
+    "first_time": "07:26",
+    "stop_times": [
+      {
+        "stop_id": "hi_155_01",
+        "name": "野呂",
+        "arrival": "07:26",
+        "departure": "07:26",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_156_01",
+        "name": "高丸三叉路",
+        "arrival": "07:30",
+        "departure": "07:30",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_154_01",
+        "name": "高丸",
+        "arrival": "07:33",
+        "departure": "07:33",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_153_01",
+        "name": "和光産業前",
+        "arrival": "07:34",
+        "departure": "07:34",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "07:36",
+        "departure": "07:36",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_157_01",
+        "name": "羽入団地",
+        "arrival": "07:38",
+        "departure": "07:38",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_158_01",
+        "name": "松原",
+        "arrival": "07:39",
+        "departure": "07:39",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_159_01",
+        "name": "前田橋",
+        "arrival": "07:40",
+        "departure": "07:40",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_160_01",
+        "name": "意東児童クラブ",
+        "arrival": "07:42",
+        "departure": "07:42",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_161_01",
+        "name": "意東小学校前",
+        "arrival": "07:43",
+        "departure": "07:43",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_162_01",
+        "name": "意東港前",
+        "arrival": "07:45",
+        "departure": "07:45",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_163_01",
+        "name": "いこいセンター",
+        "arrival": "07:46",
+        "departure": "07:46",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_164_01",
+        "name": "はなみずきの里",
+        "arrival": "07:48",
+        "departure": "07:48",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_165_01",
+        "name": "崎田会館前",
+        "arrival": "07:49",
+        "departure": "07:49",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_166_01",
+        "name": "崎田３区",
+        "arrival": "07:50",
+        "departure": "07:50",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "07:54",
+        "departure": "07:54",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "07:56",
+        "departure": "07:56",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "08:00",
+        "departure": "08:00",
+        "sequence": 18
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_shimoito_0803",
+    "service_id": "月〜土",
+    "route": "下意東線",
+    "timetable_mark": "〇",
+    "direction": "下意東線",
+    "headsign": "野呂",
+    "first_stop": "揖屋駅",
+    "first_time": "08:03",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "08:03",
+        "departure": "08:03",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "08:05",
+        "departure": "08:05",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "08:07",
+        "departure": "08:07",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_149_01",
+        "name": "東平賀",
+        "arrival": "08:12",
+        "departure": "08:12",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_151_01",
+        "name": "中意東",
+        "arrival": "08:14",
+        "departure": "08:14",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "08:15",
+        "departure": "08:15",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_153_01",
+        "name": "和光産業前",
+        "arrival": "08:17",
+        "departure": "08:17",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_154_01",
+        "name": "高丸",
+        "arrival": "08:18",
+        "departure": "08:18",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_155_01",
+        "name": "野呂",
+        "arrival": "08:22",
+        "departure": "08:22",
+        "sequence": 9
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_shimoito_1500",
+    "service_id": "月〜土",
+    "route": "下意東線",
+    "timetable_mark": "〇",
+    "direction": "下意東線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "15:00",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "15:00",
+        "departure": "15:00",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "15:01",
+        "departure": "15:01",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "15:02",
+        "departure": "15:02",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "15:05",
+        "departure": "15:05",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "15:07",
+        "departure": "15:07",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "15:09",
+        "departure": "15:09",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "15:10",
+        "departure": "15:10",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "15:12",
+        "departure": "15:12",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "15:14",
+        "departure": "15:14",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "15:16",
+        "departure": "15:16",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_166_01",
+        "name": "崎田３区",
+        "arrival": "15:20",
+        "departure": "15:20",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_165_01",
+        "name": "崎田会館前",
+        "arrival": "15:21",
+        "departure": "15:21",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_164_01",
+        "name": "はなみずきの里",
+        "arrival": "15:22",
+        "departure": "15:22",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_163_01",
+        "name": "いこいセンター",
+        "arrival": "15:24",
+        "departure": "15:24",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_162_01",
+        "name": "意東港前",
+        "arrival": "15:25",
+        "departure": "15:25",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_159_01",
+        "name": "前田橋",
+        "arrival": "15:26",
+        "departure": "15:26",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_160_01",
+        "name": "意東児童クラブ",
+        "arrival": "15:28",
+        "departure": "15:28",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_161_01",
+        "name": "意東小学校前",
+        "arrival": "15:29",
+        "departure": "15:29",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_158_01",
+        "name": "松原",
+        "arrival": "15:31",
+        "departure": "15:31",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_157_01",
+        "name": "羽入団地",
+        "arrival": "15:32",
+        "departure": "15:32",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "15:34",
+        "departure": "15:34",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_153_01",
+        "name": "和光産業前",
+        "arrival": "15:36",
+        "departure": "15:36",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_154_01",
+        "name": "高丸",
+        "arrival": "15:37",
+        "departure": "15:37",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_155_01",
+        "name": "野呂",
+        "arrival": "15:41",
+        "departure": "15:41",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_156_01",
+        "name": "高丸三叉路",
+        "arrival": "15:45",
+        "departure": "15:45",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_154_01",
+        "name": "高丸",
+        "arrival": "15:48",
+        "departure": "15:48",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_153_01",
+        "name": "和光産業前",
+        "arrival": "15:49",
+        "departure": "15:49",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "15:51",
+        "departure": "15:51",
+        "sequence": 28
+      },
+      {
+        "stop_id": "hi_151_01",
+        "name": "中意東",
+        "arrival": "15:52",
+        "departure": "15:52",
+        "sequence": 29
+      },
+      {
+        "stop_id": "hi_149_01",
+        "name": "東平賀",
+        "arrival": "15:54",
+        "departure": "15:54",
+        "sequence": 30
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "15:58",
+        "departure": "15:58",
+        "sequence": 31
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "16:00",
+        "departure": "16:00",
+        "sequence": 32
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "16:03",
+        "departure": "16:03",
+        "sequence": 33
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_shimoito_1618",
+    "service_id": "平日",
+    "route": "下意東線",
+    "timetable_mark": "▲",
+    "direction": "下意東線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "16:18",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "16:18",
+        "departure": "16:18",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "16:20",
+        "departure": "16:20",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "16:22",
+        "departure": "16:22",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_166_01",
+        "name": "崎田３区",
+        "arrival": "16:26",
+        "departure": "16:26",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_165_01",
+        "name": "崎田会館前",
+        "arrival": "16:27",
+        "departure": "16:27",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_164_01",
+        "name": "はなみずきの里",
+        "arrival": "16:28",
+        "departure": "16:28",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_163_01",
+        "name": "いこいセンター",
+        "arrival": "16:30",
+        "departure": "16:30",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_162_01",
+        "name": "意東港前",
+        "arrival": "16:31",
+        "departure": "16:31",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_159_01",
+        "name": "前田橋",
+        "arrival": "16:32",
+        "departure": "16:32",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_160_01",
+        "name": "意東児童クラブ",
+        "arrival": "16:34",
+        "departure": "16:34",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_161_01",
+        "name": "意東小学校前",
+        "arrival": "16:35",
+        "departure": "16:35",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_158_01",
+        "name": "松原",
+        "arrival": "16:37",
+        "departure": "16:37",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_157_01",
+        "name": "羽入団地",
+        "arrival": "16:38",
+        "departure": "16:38",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "16:40",
+        "departure": "16:40",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_153_01",
+        "name": "和光産業前",
+        "arrival": "16:42",
+        "departure": "16:42",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_154_01",
+        "name": "高丸",
+        "arrival": "16:43",
+        "departure": "16:43",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_155_01",
+        "name": "野呂",
+        "arrival": "16:47",
+        "departure": "16:47",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_156_01",
+        "name": "高丸三叉路",
+        "arrival": "16:51",
+        "departure": "16:51",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_154_01",
+        "name": "高丸",
+        "arrival": "16:54",
+        "departure": "16:54",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_153_01",
+        "name": "和光産業前",
+        "arrival": "16:55",
+        "departure": "16:55",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "16:57",
+        "departure": "16:57",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_151_01",
+        "name": "中意東",
+        "arrival": "16:58",
+        "departure": "16:58",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_150_01",
+        "name": "藤谷",
+        "arrival": "17:00",
+        "departure": "17:00",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_149_01",
+        "name": "東平賀",
+        "arrival": "17:02",
+        "departure": "17:02",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "17:06",
+        "departure": "17:06",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "17:08",
+        "departure": "17:08",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "17:11",
+        "departure": "17:11",
+        "sequence": 27
+      }
+    ]
+  },
+  {
+    "trip_id": "hi_shimoito_1718",
+    "service_id": "平日",
+    "route": "下意東線",
+    "timetable_mark": "▲",
+    "direction": "下意東線",
+    "headsign": "揖屋駅",
+    "first_stop": "揖屋駅",
+    "first_time": "17:18",
+    "stop_times": [
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "17:18",
+        "departure": "17:18",
+        "sequence": 1
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "17:19",
+        "departure": "17:19",
+        "sequence": 2
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "17:20",
+        "departure": "17:20",
+        "sequence": 3
+      },
+      {
+        "stop_id": "hi_104_01",
+        "name": "錦新町二丁目",
+        "arrival": "17:23",
+        "departure": "17:23",
+        "sequence": 4
+      },
+      {
+        "stop_id": "hi_105_01",
+        "name": "アイパルテ・コーナン前",
+        "arrival": "17:25",
+        "departure": "17:25",
+        "sequence": 5
+      },
+      {
+        "stop_id": "hi_103_01",
+        "name": "西揖屋",
+        "arrival": "17:27",
+        "departure": "17:27",
+        "sequence": 6
+      },
+      {
+        "stop_id": "hi_102_01",
+        "name": "三菱農機前",
+        "arrival": "17:28",
+        "departure": "17:28",
+        "sequence": 7
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "17:30",
+        "departure": "17:30",
+        "sequence": 8
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "17:32",
+        "departure": "17:32",
+        "sequence": 9
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "17:34",
+        "departure": "17:34",
+        "sequence": 10
+      },
+      {
+        "stop_id": "hi_166_01",
+        "name": "崎田３区",
+        "arrival": "17:38",
+        "departure": "17:38",
+        "sequence": 11
+      },
+      {
+        "stop_id": "hi_165_01",
+        "name": "崎田会館前",
+        "arrival": "17:39",
+        "departure": "17:39",
+        "sequence": 12
+      },
+      {
+        "stop_id": "hi_164_01",
+        "name": "はなみずきの里",
+        "arrival": "17:40",
+        "departure": "17:40",
+        "sequence": 13
+      },
+      {
+        "stop_id": "hi_163_01",
+        "name": "いこいセンター",
+        "arrival": "17:42",
+        "departure": "17:42",
+        "sequence": 14
+      },
+      {
+        "stop_id": "hi_162_01",
+        "name": "意東港前",
+        "arrival": "17:43",
+        "departure": "17:43",
+        "sequence": 15
+      },
+      {
+        "stop_id": "hi_159_01",
+        "name": "前田橋",
+        "arrival": "17:44",
+        "departure": "17:44",
+        "sequence": 16
+      },
+      {
+        "stop_id": "hi_160_01",
+        "name": "意東児童クラブ",
+        "arrival": "17:46",
+        "departure": "17:46",
+        "sequence": 17
+      },
+      {
+        "stop_id": "hi_161_01",
+        "name": "意東小学校前",
+        "arrival": "17:47",
+        "departure": "17:47",
+        "sequence": 18
+      },
+      {
+        "stop_id": "hi_158_01",
+        "name": "松原",
+        "arrival": "17:49",
+        "departure": "17:49",
+        "sequence": 19
+      },
+      {
+        "stop_id": "hi_157_01",
+        "name": "羽入団地",
+        "arrival": "17:50",
+        "departure": "17:50",
+        "sequence": 20
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "17:52",
+        "departure": "17:52",
+        "sequence": 21
+      },
+      {
+        "stop_id": "hi_153_01",
+        "name": "和光産業前",
+        "arrival": "17:54",
+        "departure": "17:54",
+        "sequence": 22
+      },
+      {
+        "stop_id": "hi_152_01",
+        "name": "羽入",
+        "arrival": "17:56",
+        "departure": "17:56",
+        "sequence": 23
+      },
+      {
+        "stop_id": "hi_151_01",
+        "name": "中意東",
+        "arrival": "17:57",
+        "departure": "17:57",
+        "sequence": 24
+      },
+      {
+        "stop_id": "hi_149_01",
+        "name": "東平賀",
+        "arrival": "17:59",
+        "departure": "17:59",
+        "sequence": 25
+      },
+      {
+        "stop_id": "hi_135_01",
+        "name": "総合体育館前",
+        "arrival": "18:03",
+        "departure": "18:03",
+        "sequence": 26
+      },
+      {
+        "stop_id": "hi_167_01",
+        "name": "ヨリアイーナ東出雲",
+        "arrival": "18:05",
+        "departure": "18:05",
+        "sequence": 27
+      },
+      {
+        "stop_id": "hi_101_01",
+        "name": "揖屋駅",
+        "arrival": "18:08",
+        "departure": "18:08",
+        "sequence": 28
+      }
+    ]
+  }
+]
